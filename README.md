@@ -1,37 +1,131 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+🚀 ZerraLanding
+Modern Landing Page Template for Fast Product Launch
 
-## Getting Started
+Launch your product in minutes — not days.
+Built with Next.js, designed for speed, flexibility, and real-world use.
 
-First, run the development server:
+🌐 Live Preview
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+👉 Demo:
+https://your-demo-link.com
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+👉 Preview:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+⚡ Why ZerraLanding?
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Most templates are either:
 
-## Learn More
+too complex 😵
+or too limited 😐
 
-To learn more about Next.js, take a look at the following resources:
+ZerraLanding is different:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+simple for beginners
+flexible for developers
+powerful for real products
+✨ Features
+⚡ Next.js App Router (latest standard)
+🎨 Clean & modern UI (TailwindCSS)
+🧩 Modular sections (Hero, Features, Pricing, etc.)
+🔄 Switch JSON → API instantly
+🧠 Type-safe (TypeScript)
+📱 Fully responsive
+🚀 Deploy-ready on Vercel
+🛠️ Getting Started
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+1. Install dependencies
+   npm install
+2. Run locally
+   npm run dev
 
-## Deploy on Vercel
+Open:
+http://localhost:3000
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+✏️ Customize Content (Super Easy)
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
-# zerrax-ui-template
+All content lives in ONE file:
+
+/src/data/landing.json
+
+Example:
+
+{
+"hero": {
+"title": "Your Product",
+"subtitle": "Launch faster with this template"
+}
+}
+
+👉 Just edit → save → done
+No coding required.
+
+🔌 Use API Instead (Optional)
+
+Want dynamic content? Easy.
+
+Step 1: Update .env.local
+NEXT_PUBLIC_DATA_SOURCE=api
+Step 2: Set your API
+
+Edit:
+
+/src/lib/getLandingData.ts
+
+Replace:
+
+fetch("https://your-api.com/landing")
+Step 3: Match structure
+{
+"hero": {
+"title": "From API",
+"subtitle": "Dynamic content"
+}
+}
+
+👉 No component changes needed.
+
+🚀 Deploy in Minutes
+
+Deploy instantly with Vercel:
+
+Push to GitHub
+Import project
+Click Deploy
+
+Done 🎉
+
+💰 Get This Template
+
+Save hours of setup and start building immediately.
+
+👉 Buy now:
+https://your-product-link.com
+
+🎯 Perfect For
+SaaS landing pages
+Startup MVPs
+Indie hackers
+Personal products
+Portfolio landing pages
+🧠 Built for Real Use
+
+This isn’t just a UI template.
+
+It’s designed to be:
+
+maintainable
+scalable
+production-ready
+📄 License
+✅ Personal use
+✅ Commercial use
+❌ Redistribution not allowed
+💬 Final Note
+
+If you want:
+
+faster launch
+cleaner code
+flexible structure
+
+ZerraLanding is built for you.
